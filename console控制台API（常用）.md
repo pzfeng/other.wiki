@@ -24,10 +24,19 @@
 >
 
 ### 3、console.log(object [, object, ...])
+### 4、console.debug(object [, object, ...])
+### 5、console.info(object [, object, ...])
+### 6、console.warn(object [, object, ...])
+### 7、console.error(object [, object, ...])
 >######用途：
->在控制台显示信息
 >
->######参数：
+>* 3、4、5、在控制台显示信息
+>
+>* 6、在控制台显示警告信息
+>
+>* 7、在控制台显示错误信息
+>
+>######参数（3-7）：
 >object：需要输出的内容，可多参数，可带格式
 >
 >以下为格式说明：
@@ -40,8 +49,6 @@
 |%o	        |输出为一个可扩展的DOM元素(如面板)的元素|
 |%O	        |输出为一个可扩展的JavaScript对象|
 |%c	        |根据指定CSS样式输出字符串.|
->
->object：提示信息，无类型限制
 >
 >e.g
 >
@@ -57,7 +64,9 @@
 >
 >`console.log("User %c has %d points", 'color: red;font-size:30px', 1.1);`
 >
-### 1、console.assert(expression, object)
+>****注：其他方法与log使用一致
+
+### 4、console.assert(expression, object)
 >######用途：
 >通判断expression表达式是否为false，如果为false就会显示object
 >
