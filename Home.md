@@ -24,11 +24,12 @@
 >
 ### 3、console.log(object [, object, ...])
 >######用途：
->通判断expression表达式是否为false，如果为false就会显示object
+>在控制台显示信息
 >
 >######参数：
->expression：一个表达式
+>object：需要输出的内容，可多参数，可带格式
 >
+>以下为格式说明：
 
 | 格式说明符        | 描述 |
 | ------------- |:-------------:|
@@ -43,10 +44,14 @@
 >
 >e.g
 >
-`var list = document.querySelector('#myList');`
+>一个参数输出：
+`console.log("App started");`
 >
-`console.assert(list.childNodes.length < 10, "List item count is >= 10");`
+>多参数操作：格式化输出内容，与C等语言一样
+`console.log("User %s has %d points", userName, userPoints);`
 >
+>多参数：带css输出内容
+>`console.log("User %c has %d points", 'color: red;font-size:30px', 1.1);`
 >
 ### 1、console.assert(expression, object)
 >######用途：
