@@ -13,7 +13,7 @@
 >
 `console.assert(list.childNodes.length < 10, "List item count is >= 10");`
 >
->
+
 ### 2、console.clear()
 >######用途：
 >清空控制台
@@ -22,6 +22,7 @@
 >无
 >
 >
+
 ### 3、console.log(object [, object, ...])
 >######用途：
 >在控制台显示信息
@@ -44,13 +45,16 @@
 >
 >e.g
 >
->一个参数输出：
+>* 一个参数输出：
+>
 `console.log("App started");`
 >
->多参数操作：格式化输出内容，与C等语言一样
+>* 多参数操作：格式化输出内容，与C等语言一样
+>
 `console.log("User %s has %d points", userName, userPoints);`
 >
->多参数：带css输出内容
+>* 多参数：带css输出内容
+>
 >`console.log("User %c has %d points", 'color: red;font-size:30px', 1.1);`
 >
 ### 1、console.assert(expression, object)
