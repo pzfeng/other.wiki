@@ -65,20 +65,3 @@
 >`console.log("User %c has %d points", 'color: red;font-size:30px', 1.1);`
 >
 >****注：其他方法与log使用一致
-
-### 4、console.assert(expression, object)
->######用途：
->通判断expression表达式是否为false，如果为false就会显示object
->
->######参数：
->expression：一个表达式
->
->object：提示信息，无类型限制
->
->e.g
->
-`var list = document.querySelector('#myList');`
->
-`console.assert(list.childNodes.length < 10, "List item count is >= 10");`
->
->
